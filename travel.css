@@ -1,0 +1,42 @@
+
+.ttt {
+    display: flex;
+    gap: 30px;
+    
+}
+
+body {
+    margin: 0px;
+}
+
+.point {
+    list-style: none;
+    color: brown;
+}
+.img {
+    background-image: url(elegant-skin-care-banner-design.jpg);
+    height: 600px;
+    width: 1513px;
+    overflow-x: hidden;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+header{
+    position: fixed;
+    width: 1520px;
+    margin: 0;
+}
+.velo {
+    display: flex;
+  
+}  
+
+.div1 {
+    background-color: rgb(209, 221, 181);
+    display: flex;
+    justify-content: space-around;
+    color: brown;
+    align-items: center;
+    
+}
